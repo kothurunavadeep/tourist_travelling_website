@@ -1,0 +1,82 @@
+.heading{
+    color:blue;
+    font-size: 50px;
+    font-style:italic;
+    font-weight: bold;
+    text-decoration: underline;
+    
+}
+.paragraph{
+    color:black;
+    font-style: italic;
+    font-size: 25px;
+}
+.total{
+    height:100vh;
+    width:100vw;
+   background-image: url("https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2018/09/world-tourism-1-1535872016.jpg");
+   background-size: cover;
+}
+.button{
+    color:black;
+    height: 36px;
+    width: 136px;
+    font-size: 20px;
+    border-radius: 36px;
+    background-color: aqua;
+    border-width: 0px;
+    
+}
+.t-total{
+    text-align: center;
+    background-color: white;
+    border-top-left-radius: 36px;
+    border-top-right-radius: 35px;
+    padding:5px;
+
+}
+.fp-m-total{
+    background-image: url("https://img.freepik.com/free-photo/landscape-railay-beach-sunrise-krabi-thailand_335224-1398.jpg?w=1380&t=st=1696866528~exp=1696867128~hmac=5ef0b30b2118e7b12ff46a550b7de2fce0376095e5fe63b9d8e2813468b09f8f");
+    background-size: cover;
+    height:100vh;
+    
+} 
+.fp-m-heading{
+    padding:25px;
+    font-size: 40px;
+}
+.fp-2m-total{
+    background-color: aliceblue;
+    padding:16px;
+    border-radius: 15px;
+    margin: 15px;
+}
+.fp-2m-heading{
+    color:black;
+    font-size: 25px;
+    
+}
+.fp-2m-paragraph{
+    color: black;
+    font-size:20px ;
+}
+.fp-2img{
+    height:120px;
+    width:100px;
+}
+.detail-head{
+    color: blueviolet;
+    font-style: italic;
+    font-weight: bold;
+    padding:20px;
+}
+.detail-total{
+    margin:50px;
+    height: 15px
+
+}
+
+
+
+
+
